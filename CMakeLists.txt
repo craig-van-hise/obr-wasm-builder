@@ -41,6 +41,14 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(absl eigen obr pffft)
 
+# Patch OBR to fix C++20 std::numbers issue in C++17 builds
+message(STATUS "Patching OBR constants.h...")
+configure_file(
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/patches/constants.h"
+    "${obr_SOURCE_DIR}/obr/common/constants.h"
+    COPYONLY
+)
+
 # Add PFFFT library manually since it doesn't have a CMakeLists.txt
 add_library(pffft_lib STATIC 
     "${pffft_SOURCE_DIR}/pffft.c"
