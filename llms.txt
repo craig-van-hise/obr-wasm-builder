@@ -1,0 +1,14 @@
+# OBR WASM Builder - Knowledge Map
+
+## Local Documentation
+- [README.md](./README.md): Project overview, installation, and usage.
+- [PROJECT_STATE.md](./PROJECT_STATE.md): Architecture, tech stack, and current development status.
+- [PRP #0](./PRPs/%23%200.md): Product Requirements Prompt and phased implementation plan.
+
+## External Documentation
+- [Emscripten Settings](https://emscripten.org/docs/tools_reference/settings_reference.html)
+- [Emscripten SIMD](https://emscripten.org/docs/porting/simd.html)
+- [Abseil Quickstart](https://abseil.io/docs/cpp/quickstart-cmake.html)
+- [Abseil Logging](https://abseil.io/docs/cpp/guides/logging)
+- [Google OBR Repo](https://github.com/google/obr)
+- [Web Audio API Buffer](https://developer.mozilla.org/en-US/docs/Web/API/AudioBuffer)

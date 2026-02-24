@@ -1,0 +1,32 @@
+# Build
+build/
+bin/
+obj/
+
+# Dependencies
+node_modules/
+_deps/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+
+# Git
+.git/
+
+# IDE
+.vscode/
+.idea/
+
+# WASM build artifacts
+*.js
+*.wasm
+*.wasm.map
+*.wasm.lto.o
+error.log
+make.log
+project_tree.txt
+PROJECT_CONTEXT_BUNDLE.md
