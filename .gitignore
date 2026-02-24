@@ -22,8 +22,8 @@ Thumbs.db
 .idea/
 
 # WASM build artifacts
-*.js
-*.wasm
+build/*.js
+build/*.wasm
 *.wasm.map
 *.wasm.lto.o
 error.log
